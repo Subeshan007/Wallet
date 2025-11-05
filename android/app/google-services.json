@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "659327877679",
+    "project_id": "wallet-a3823",
+    "storage_bucket": "wallet-a3823.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659327877679:android:6217f202ab03db6e0f3cda",
+        "android_client_info": {
+          "package_name": "com.example.wallet"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "659327877679-jkaurltrh8e81acqb3f1uecgvn9mdbrm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.wallet",
+            "certificate_hash": "b139befd6f998fcf0576c27ac7ed63fcf2d3252f"
+          }
+        },
+        {
+          "client_id": "659327877679-9fkn6atpni75q36f250elkh7ckcfq2s8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBH0PsRVjcSkErBVtUVOuDVgrFHkHOOyeE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "659327877679-9fkn6atpni75q36f250elkh7ckcfq2s8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "659327877679-omarksmfll5sdtb6la6e3b174dakt755.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wallet"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

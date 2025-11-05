@@ -1,0 +1,77 @@
+name: wallet
+description: A secure family document management app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.14.0
+  firebase_messaging: ^14.7.10
+  http: ^1.2.2
+  
+  # Authentication
+  google_sign_in: ^6.2.1
+  
+  # Security & Encryption
+  flutter_secure_storage: ^9.0.0
+  encrypt: ^5.0.3
+  
+  # Media & Files
+  image_picker: ^1.0.7
+  printing: ^5.12.0
+  pdf: ^3.10.7
+  share_plus: ^7.2.2
+  file_picker: ^8.0.0
+  
+  # Notifications
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.2
+  
+  # Navigation & State
+  go_router: ^13.0.1
+  provider: ^6.1.1
+  
+  # Utilities
+  uuid: ^4.3.3
+  intl: ^0.18.1
+  path_provider: ^2.1.2
+  path: ^1.8.3
+  shared_preferences: ^2.3.2
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_native_splash: ^2.3.10
+  flutter_launcher_icons: ^0.13.1
+  image: ^4.2.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+
+flutter_native_splash:
+  color: "#1976D2"
+  image: assets/images/splash_logo.png
+  android: true
+  ios: true
+
+# Launcher icon configuration
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icons/app_icon.png
+  adaptive_icon_background: "#1976D2"
+  adaptive_icon_foreground: assets/icons/app_icon_foreground_padded.png

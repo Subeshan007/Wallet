@@ -1,0 +1,38 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper function to check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Helper function to check if user owns the document
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+    
+    // Users collection
+    match /users/{userId} {
+      // Users can only read/write their own document
+      allow read, write: if isAuthenticated() && isOwner(userId);
+      
+      // Family members subcollection
+      match /family/{memberId} {
+        // Users can only read/write family members they own
+        allow read, write: if isAuthenticated() && isOwner(userId);
+        
+        // Documents subcollection
+        match /documents/{documentId} {
+          // Users can only read/write documents of their family members
+          allow read, write: if isAuthenticated() && isOwner(userId);
+        }
+      }
+    }
+    
+    // Deny all other accesses
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
