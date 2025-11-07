@@ -5,6 +5,11 @@
 A Flutter app to securely store, manage, and share your family documents with encrypted local storage, optional encrypted cloud backups, and a smooth, modern UI.A Flutter application for securely managing family documents with Firebase authentication and **local encrypted storage**.
 
 
+## 📱 Download Wallet App
+You can download the latest version of the app below:
+
+👉 [Download APK](https://github.com/Subeshan007/Wallet/releases/latest/download/app-release.apk)
+
 
 - Platform: Android (iOS scaffold included)> **💰 100% FREE** - Uses Firebase Free Tier + Local Device Storage!
 
